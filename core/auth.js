@@ -9,6 +9,12 @@ export const roles = {
 
 const SESSION_KEY = "kasirria-current-user";
 
+function normalizeRole(role) {
+  const value = String(role || "Kasir").trim();
+  const normalized = value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
+  return ["Owner", "Admin", "Kasir", "Karyawan"].includes(normalized) ? normalized : "Kasir";
+}
+
 export function restoreSession() {
   if (!store.data.settings.loginRequired || store.data.settings.simpleOwnerMode) {
     store.currentUser = { id: "owner", name: "Owner", role: "Owner" };
@@ -22,7 +28,9 @@ export function restoreSession() {
   }
 
   try {
-    store.currentUser = JSON.parse(saved);
+    const restored = JSON.parse(saved);
+    restored.role = normalizeRole(restored.role);
+    store.currentUser = restored;
   } catch {
     store.currentUser = null;
   }
@@ -35,7 +43,7 @@ export function login(username, password) {
 
   if (!user || user.password !== String(password)) return false;
 
-  store.currentUser = { id: user.id, name: user.name, role: user.role, photo: user.photo };
+  store.currentUser = { id: user.id, name: user.name, role: normalizeRole(user.role), photo: user.photo };
   sessionStorage.setItem(SESSION_KEY, JSON.stringify(store.currentUser));
   addActivity(`Login sebagai ${user.name}`);
   return true;
@@ -49,7 +57,8 @@ export function logout() {
 
 export function canAccess(page) {
   if (!store.data.settings.loginRequired || store.data.settings.simpleOwnerMode) return true;
-  return roles[store.currentUser?.role || "Kasir"]?.includes(page);
+  const role = normalizeRole(store.currentUser?.role);
+  return roles[role]?.includes(page);
 }
 
 export function firstPageForRole() {

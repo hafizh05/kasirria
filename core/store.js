@@ -103,11 +103,17 @@ function normalizeUsers(users) {
         user.name?.toLowerCase().replace(/\s+/g, "") ||
         "",
       password,
-      role: user.role || "Kasir",
+      role: normalizeRole(user.role),
       photo: user.photo || "",
       active: user.active !== false
     };
   });
+}
+
+function normalizeRole(role) {
+  const value = String(role || "Kasir").trim();
+  const normalized = value.charAt(0).toUpperCase() + value.slice(1).toLowerCase();
+  return ["Owner", "Admin", "Kasir", "Karyawan"].includes(normalized) ? normalized : "Kasir";
 }
 
 export function saveData() {

@@ -55,13 +55,13 @@ py backend_server.py
 Buka di komputer Windows:
 
 ```text
-http://localhost:4173
+http://localhost:8080
 ```
 
 Untuk HP Android atau komputer lain dalam WiFi yang sama, gunakan alamat yang muncul di terminal, contoh:
 
 ```text
-http://192.168.1.10:4173
+http://192.168.1.10:8080
 ```
 
 Data tetap disimpan offline di browser. Jika backend Python aktif, aplikasi juga akan mencoba menyinkronkan data ke `kasir_serbaguna.db`.
@@ -101,7 +101,7 @@ Catatan penting:
 py backend_server.py
 ```
 
-2. Buka `http://localhost:4173` di Microsoft Edge atau Google Chrome.
+2. Buka `http://localhost:8080` di Microsoft Edge atau Google Chrome.
 3. Klik tombol `Install Aplikasi` jika muncul, atau buka menu browser lalu pilih `Apps` / `Install this site as an app`.
 4. Setelah terpasang, aplikasi bisa dibuka dari Start Menu Windows.
 
@@ -114,7 +114,7 @@ py backend_server.py
 py backend_server.py
 ```
 
-3. Di HP, buka alamat LAN yang muncul di terminal, misalnya `http://192.168.1.10:4173`.
+3. Di HP, buka alamat LAN yang muncul di terminal, misalnya `http://192.168.1.10:8080`.
 4. Klik tombol `Install Aplikasi` jika muncul, atau di Chrome Android pilih menu titik tiga lalu `Add to Home screen` / `Tambahkan ke layar utama`.
 5. Ikon Kasir akan muncul di layar utama HP.
 
