@@ -1,0 +1,24 @@
+TOKO MANDIRI
+Kasir Serbaguna
+----------------------------------
+No      : 20260529004649
+Tanggal : 29/05/2026 00:46
+Metode  : QRIS
+----------------------------------
+Nasi Goreng
+  1 x     Rp18.000     Rp18.000
+coding
+  1 x  Rp1.000.000  Rp1.000.000
+Pulsa 50K
+  1 x     Rp52.000     Rp52.000
+Air Mineral
+  1 x      Rp4.000      Rp4.000
+----------------------------------
+Subtotal  : Rp1.074.000
+Diskon    : Rp0
+Pajak     : Rp0
+TOTAL     : Rp1.074.000
+Dibayar   : Rp1.074.000
+Kembalian : Rp0
+----------------------------------
+Terima kasih.

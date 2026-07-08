@@ -1,0 +1,143 @@
+{
+  "products": [
+    {
+      "id": "p-1",
+      "name": "Nasi Goreng",
+      "category": "Makanan",
+      "price": 18000,
+      "stock": 20,
+      "photo": ""
+    },
+    {
+      "id": "p-2",
+      "name": "Es Teh Manis",
+      "category": "Minuman",
+      "price": 5000,
+      "stock": 35,
+      "photo": ""
+    },
+    {
+      "id": "p-3",
+      "name": "Kopi Susu",
+      "category": "Minuman",
+      "price": 12000,
+      "stock": 18,
+      "photo": ""
+    },
+    {
+      "id": "p-4",
+      "name": "Roti Bakar",
+      "category": "Snack",
+      "price": 15000,
+      "stock": 14,
+      "photo": ""
+    },
+    {
+      "id": "p-5",
+      "name": "Pulsa 50K",
+      "category": "Digital",
+      "price": 52000,
+      "stock": 9,
+      "photo": ""
+    },
+    {
+      "id": "p-6",
+      "name": "Air Mineral",
+      "category": "Minuman",
+      "price": 4000,
+      "stock": 40,
+      "photo": ""
+    }
+  ],
+  "history": [
+    {
+      "id": "20260529010339",
+      "date": "29/05/2026",
+      "time": "01:03",
+      "payment_method": "Tunai",
+      "items": [
+        {
+          "id": "p-5",
+          "name": "Pulsa 50K",
+          "price": 52000,
+          "qty": 1
+        },
+        {
+          "id": "p-4",
+          "name": "Roti Bakar",
+          "price": 15000,
+          "qty": 2
+        }
+      ],
+      "subtotal": 82000,
+      "discount": 0.0,
+      "tax": 0.0,
+      "total": 82000.0,
+      "paid": 100000.0,
+      "change": 18000.0
+    },
+    {
+      "id": "20260529004649",
+      "date": "29/05/2026",
+      "time": "00:46",
+      "payment_method": "QRIS",
+      "items": [
+        {
+          "id": "p-1",
+          "name": "Nasi Goreng",
+          "price": 18000,
+          "qty": 1
+        },
+        {
+          "id": "p-20260529003100522020",
+          "name": "coding",
+          "price": 1000000.0,
+          "qty": 1
+        },
+        {
+          "id": "p-5",
+          "name": "Pulsa 50K",
+          "price": 52000,
+          "qty": 1
+        },
+        {
+          "id": "p-6",
+          "name": "Air Mineral",
+          "price": 4000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 1074000.0,
+      "discount": 0.0,
+      "tax": 0.0,
+      "total": 1074000.0,
+      "paid": 1074000.0,
+      "change": 0.0
+    },
+    {
+      "id": "20260529002538",
+      "date": "29/05/2026",
+      "time": "00:25",
+      "items": [
+        {
+          "id": "p-1",
+          "name": "Nasi Goreng",
+          "price": 18000,
+          "qty": 1
+        },
+        {
+          "id": "p-2",
+          "name": "Es Teh Manis",
+          "price": 5000,
+          "qty": 1
+        }
+      ],
+      "subtotal": 23000,
+      "discount": 2300.0,
+      "tax": 4140.0,
+      "total": 24840.0,
+      "paid": 50000.0,
+      "change": 25160.0
+    }
+  ]
+}
