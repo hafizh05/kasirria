@@ -15,15 +15,10 @@ export const pages = [
   ["help", "Bantuan", "?"]
 ];
 
-const forcedPages = new Set(["analytics"]);
-
 export function shell() {
   const initials = String(store.currentUser?.name || "F").trim().charAt(0).toUpperCase();
   const photo = store.currentUser?.photo ? `<img src="${store.currentUser.photo}" alt="Avatar">` : `<span>${initials}</span>`;
-  const navItems = [
-    ...pages.filter(([id]) => canAccess(id) || forcedPages.has(id)).map(([id, label, icon]) => `<button data-page="${id}"><span class="nav-icon">${icon}</span><span>${label}</span></button>`),
-    ...(!pages.some(([id]) => id === "analytics") ? ['<button data-page="analytics"><span class="nav-icon">📊</span><span>Analitik</span></button>'] : [])
-  ];
+  const navItems = pages.filter(([id]) => canAccess(id)).map(([id, label, icon]) => `<button data-page="${id}"><span class="nav-icon">${icon}</span><span>${label}</span></button>`);
 
   return `
     <aside class="sidebar">

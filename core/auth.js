@@ -1,10 +1,40 @@
 import { store, addActivity } from "./store.js";
 
 export const roles = {
-  Owner: ["dashboard", "cashier", "orders", "products", "analytics", "stock", "reports", "finance", "users", "settings", "help"],
-  Admin: ["dashboard", "orders", "products", "analytics", "stock", "reports", "finance", "users", "help"],
-  Kasir: ["dashboard", "cashier", "orders", "help"],
-  Karyawan: ["dashboard", "cashier", "orders", "help"]
+  Owner: [
+    "dashboard",
+    "cashier",
+    "orders",
+    "products",
+    "analytics",
+    "stock",
+    "reports",
+    "finance",
+    "users",
+    "settings",
+    "help",
+  ],
+  Admin: [
+    "dashboard",
+    "cashier",
+    "orders",
+    "products",
+    "analytics",
+    "stock",
+    "reports",
+    "finance",
+    "users",
+    "help",
+  ],
+  Kasir: [
+    "dashboard",
+    "cashier",
+    "orders",
+    "analytics",
+    "reports",
+    "help",
+  ],
+  Karyawan: ["dashboard", "cashier", "orders", "help"],
 };
 
 const SESSION_KEY = "kasirria-current-user";
